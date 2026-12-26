@@ -1,23 +1,24 @@
 ## 📱 Applications
 
-### IntelliCasePro
+### IntelliCase Pro
 
 * Full-stack case management system for investigative workflows
 * Web app: ASP.NET Core 8 MVC, EF Core, SQLite, Docker
 * Android app: Kotlin, Jetpack Compose, Material 3
 * Features authentication, case tracking, evidence management, billing, calendar, and reporting
-* Dockerized for deployment
+* One-click Windows download with seeded demo data; also Dockerized for deployment
 
 **Tech:** ASP.NET Core 8 MVC, Razor Views, EF Core, SQLite, Docker, Kotlin, Jetpack Compose, Material 3, Android Studio, Gradle  
 **Platforms:** Web, Android
 
+🔗 Download for Windows (no install, demo login in START-HERE.txt): https://github.com/Kyla-Zeit/intellicase-pro/releases/latest
 🔗 Repo: https://github.com/Kyla-Zeit/intellicase-pro
 
 ---
 
 ### FairScreen
 
-* Local-first, AI-assisted interview practice application designed to improve the substance of candidates’ answers
+* Local-first interview practice application with deterministic, transcript-based coaching designed to improve the substance of candidates’ answers
 * Generates role-aware questions from job and résumé context and supports text-only, microphone, camera, and combined recording modes
 * Provides transcript review, tailored coaching, stronger-answer suggestions, saved sessions, reports, and privacy-focused browser storage
 * Uses on-device MediaPipe video-condition analysis, browser speech recognition, deterministic transcript analysis, and graceful fallbacks when optional dependencies fail
@@ -26,48 +27,64 @@
 **Tech:** React, TypeScript, Vite, IndexedDB, MediaPipe, MediaRecorder, Web Speech API, PDF.js, Mammoth, Vitest, Playwright, GitHub Actions
 
 🔗 Live: https://kyla-zeit.github.io/fairscreen/
+🔗 Download for Windows (offline): https://github.com/Kyla-Zeit/fairscreen/releases/latest
 🔗 Repo: https://github.com/Kyla-Zeit/fairscreen
 
 ---
 
 ### PocketTicker
 
-* Mobile financial & cryptocurrency market tracking application featuring real-time market data, interactive sparklines, multi-timeframe price charts, and global asset search
+* Mobile financial & cryptocurrency market tracking application featuring interactive sparklines, multi-timeframe price charts, and global asset search; live CoinGecko data when configured, and credential-free simulated data in the published demo APK
 * Local-first architecture with persistent storage for custom watchlists, simulated portfolio holdings with real-time P&L tracking, and user-defined threshold price alerts
 * Hardware-backed biometric authentication (Face ID, fingerprint, and device passcode) backed by Android Keystore with a cold-start privacy gate
 * Background price alert monitoring engine powered by Android JobScheduler (`react-native-background-fetch`) and native local notifications (`@notifee/react-native`)
-* Decoupled provider architecture with runtime Zod schema validation, supporting credential-free offline mock data and live CoinGecko market data feeds
+* Decoupled provider architecture with runtime Zod schema validation, supporting credential-free offline mock data (the published demo default) and live CoinGecko market data feeds when built with that provider configured
 * Tested with comprehensive automated test suites covering API clients, storage repositories, background evaluation tasks, and biometric gateways
 
-**Tech:** React Native, TypeScript, React Navigation, TanStack Query, Zod, MMKV, Notifee, react-native-keychain, react-native-background-fetch, Jest, GitHub Actions  
-**Platforms:** Android, iOS
+**Tech:** React Native, TypeScript, React Navigation, TanStack Query, Zod, AsyncStorage, Notifee, react-native-keychain, react-native-background-fetch, Jest, GitHub Actions  
+**Platforms:** Android (an iOS project scaffold is in the repo but is not built or tested)
 
+🔗 Download Android demo APK: https://github.com/Kyla-Zeit/PocketTicker/releases/latest
 🔗 Repo: https://github.com/Kyla-Zeit/PocketTicker
 
 ---
 
 ### SignalRoute
 
-* AI-assisted GTM automation prototype for inbound revenue workflows
-* Processes CRM lead events through deterministic enrichment, explainable qualification and scoring, account research, lead routing, and personalized outreach
-* Includes human review before CRM synchronization, with editable outreach, approve/reject controls, audit history, GTM metrics, and qualification evals
-* Uses SQLite persistence and a tool-assisted research architecture, with optional HubSpot and OpenAI adapters when credentials are supplied
-* Includes automated build, unit-test, and standalone demo verification through GitHub Actions
+* Local-first go-to-market workflow prototype: simulated lead enrichment, explainable qualification and scoring, template outreach drafts, and mock CRM sync, with human review before anything is recorded
+* Deliberately honest demo scope — nothing is emailed or sent anywhere; optional HubSpot and OpenAI adapters exist only in the separate API build and need your own credentials
+* Includes audit history, GTM metrics, and qualification evals, with automated build, unit-test, and standalone demo verification through GitHub Actions
 
 **Tech:** React, TypeScript, Vite, Node.js, Express, SQLite, Vitest, Docker, GitHub Actions
 
+🔗 Download for Windows (no account, API key, or install): https://github.com/Kyla-Zeit/signalroute/releases/latest
 🔗 Repo: https://github.com/Kyla-Zeit/signalroute
+
+---
+
+### EvidenceGraph
+
+* Digital evidence and investigative intelligence platform with a dual-store design: PostgreSQL as the authoritative system of record, Neo4j as a derived graph projection, and MinIO write-once object storage
+* Seeded synthetic case (Operation Northstar: 50 evidence items, 15 entities, and 7 relationships) with deterministic entity extraction, human-in-the-loop confirmation, Cytoscape link analysis, timeline contradiction flags, and a tamper-evident SHA-256 audit chain
+* Citation-grounded answer workspace powered by a deterministic mock provider — no live LLM is called in the shipped build, and the README says so plainly
+* Runs locally as six Docker services; there is no hosted live demo
+
+**Tech:** ASP.NET Core 8, EF Core, PostgreSQL, Python, FastAPI, Neo4j, MinIO, React, TypeScript, Cytoscape.js, Docker
+
+🔗 Download Docker demo zip (needs Docker Desktop, demo login in START-HERE.txt): https://github.com/Kyla-Zeit/EvidenceGraph/releases/latest
+🔗 Repo: https://github.com/Kyla-Zeit/EvidenceGraph
 
 ---
 
 ### Storm Chaser App
 
-* Weather tracking and storm documentation application
-* Supports photo capture, metadata logging, and local storage
-* Designed for both desktop and mobile usage
+* Mobile-first weather and storm field-documentation application with live Open-Meteo conditions and forecasts
+* Supports photo capture, GPS and weather metadata logging, local-first report storage, a storm log, and map review
+* Designed for both desktop and mobile usage, with a Capacitor Android project in the repo
 
-**Tech:** React, Vite, IndexedDB, APIs
+**Tech:** React, TypeScript, Vite, Capacitor, Leaflet, IndexedDB, Open-Meteo API
 
+🔗 Live: https://kyla-zeit.github.io/storm-chaser-app/
 🔗 Repo: https://github.com/Kyla-Zeit/storm-chaser-app
 
 ---
@@ -80,18 +97,20 @@
 
 **Tech:** Android, Android Studio, APK Demo
 
+🔗 Download Android demo APK: https://github.com/Kyla-Zeit/BespokeOpsAndroid/releases/latest
 🔗 Repo: https://github.com/Kyla-Zeit/BespokeOpsAndroid
 
 ---
 
 ### Niagara Event Finder
 
-* Full-stack event discovery platform
-* Backend API with Spring Boot and H2 database
-* Frontend built with React
+* Full-stack event discovery platform for the Niagara region, with search, category filters, event details, accounts, and persistent favorites
+* Backend API with Spring Boot, Spring Security, and a file-based H2 database; the live demo is the frontend only, so accounts need the backend running locally
+* Frontend built with React and TypeScript, with guest-to-account favorite migration
 
-**Tech:** React, Spring Boot, Java, H2
+**Tech:** React, TypeScript, Vite, Spring Boot, Java, H2
 
+🔗 Live (frontend demo): https://kyla-zeit.github.io/niagara-event-finder/
 🔗 Repo: https://github.com/Kyla-Zeit/niagara-event-finder
 
 ---
@@ -179,11 +198,10 @@
 
 ## 🧪 Additional Projects
 
-* alam-car-care
-* kilashbeauty
-* diaspora-film-festival
-* starfall-protocol
-* others
+* [alam-car-care](https://github.com/Kyla-Zeit/alam-car-care)
+* [kilashbeauty](https://github.com/Kyla-Zeit/kilashbeauty)
+* [diaspora-film-festival](https://github.com/Kyla-Zeit/diaspora-film-festival)
+* [starfall-protocol](https://github.com/Kyla-Zeit/starfall-protocol)
 
 ---
 
